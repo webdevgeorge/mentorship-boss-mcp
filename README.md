@@ -1,5 +1,7 @@
 # Mentorship Boss MCP server: Instagram & YouTube for Claude and ChatGPT
 
+[![MCP Badge](https://lobehub.com/badge/mcp/webdevgeorge-mentorship-boss-mcp)](https://lobehub.com/mcp/webdevgeorge-mentorship-boss-mcp)
+
 A hosted **Instagram and YouTube MCP server**. Add one address to Claude or ChatGPT, sign in with Instagram or Google, and run your accounts by asking. You can post and schedule Reels, Stories and YouTube Shorts, set up comment-to-DM, answer DMs, and see which posts brought leads.
 
 It runs on Meta's and Google's official APIs. There's nothing to install and no API key.
