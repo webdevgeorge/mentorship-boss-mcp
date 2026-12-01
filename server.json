@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.mentorshipboss/mentorship-boss",
+  "title": "Mentorship Boss",
+  "description": "Instagram & YouTube: post, schedule, comment-to-DM, follow-ups and leads from your AI chat.",
+  "websiteUrl": "https://www.mentorshipboss.com/social-media-mcp",
+  "version": "1.0.2",
+  "icons": [
+    {
+      "src": "https://www.mentorshipboss.com/brand/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.mentorshipboss.com/"
+    }
+  ]
+}
